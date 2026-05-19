@@ -1,0 +1,116 @@
+body {
+    background-color: #006aa7; /* Azul Suécia de fundo */
+    background-image: url('BandeiraDaSuecia.png'); /* Nome corrigido aqui */
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header {
+    background-color: rgba(0, 106, 167, 0.95);
+    width: 100%;
+    text-align: center;
+    color: #fecc00;
+    padding: 20px 0;
+    border-bottom: 5px solid #fecc00;
+}
+
+.estadio-container {
+    background-image: url('campo.jpeg');
+    background-size: cover;
+    background-position: center;
+    width: 90%;
+    max-width: 700px;
+    margin: 30px 0;
+    padding: 30px;
+    border-radius: 20px;
+    border: 6px solid white; /* Linhas do campo */
+    box-shadow: 0 0 40px rgba(0,0,0,0.8);
+    color: white;
+    text-align: center;
+}
+
+.sessao {
+    background-color: rgba(0, 50, 0, 0.8);
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+/* Botões Verdes e Brancos */
+.btn-campo {
+    background-color: #28a745;
+    color: white;
+    border: 2px solid white;
+    padding: 12px 24px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+    text-transform: uppercase;
+}
+
+.btn-campo:hover {
+    background-color: white;
+    color: #28a745;
+}
+
+.btn-remover {
+    background-color: white;
+    color: #dc3545;
+    border: 1px solid #dc3545;
+    padding: 4px 8px;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+.btn-secreto {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #28a745;
+    color: white;
+    border: 3px solid white;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    font-size: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 999;
+}
+
+input {
+    padding: 10px;
+    margin: 10px;
+    border-radius: 4px;
+    border: none;
+}
+
+.inputs-row input {
+    width: 60px;
+    text-align: center;
+}
+
+ul { list-style: none; padding: 0; }
+li {
+    background: rgba(255, 255, 255, 0.1);
+    margin: 5px 0;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.tatico-box {
+    display: none;
+    background-color: #28a745;
+    border: 4px double white;
+    margin-top: 20px;
+    padding: 15px;
+}
+
+.resultado { margin-top: 10px; font-weight: bold; }

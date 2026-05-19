@@ -1,0 +1,64 @@
+
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Copa da Lógica - Suécia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>SELEÇÃO DA SUÉCIA - COPA 2026</h1>
+        <h2 id="exibirTreinador">Treinador Oficial: __________</h2>
+    </header>
+
+    <div class="estadio-container">
+        
+        <div class="sessao">
+            <h3>Assinatura do Comandante</h3>
+            <input type="text" id="nomeTreinador" placeholder="Seu nome...">
+            <button class="btn-campo" onclick="assumirCargo()">Assumir Cargo</button>
+        </div>
+
+        <div class="sessao">
+            <h3>Convocação</h3>
+            <input type="text" id="nomeJogador" placeholder="Nome do Jogador">
+            <button class="btn-campo" onclick="convocar()">Convocar</button>
+            <p id="contadorVagas">Vagas: 0 / 26</p>
+            <ul id="listaElenco"></ul>
+        </div>
+
+        <div class="sessao">
+            <button class="btn-campo" onclick="sortearCapitao()">Definir Capitão</button>
+            <div id="resultadoCapitao" class="resultado"></div>
+        </div>
+
+        <div class="sessao">
+            <h3>Fase de Grupos</h3>
+            <div class="inputs-row">
+                <input type="number" id="vitorias" placeholder="V">
+                <input type="number" id="empates" placeholder="E">
+                <input type="number" id="derrotas" placeholder="D">
+            </div>
+            <button class="btn-campo" onclick="calcularClassificacao()">Calcular Classificação</button>
+            <div id="statusClassificacao" class="resultado"></div>
+        </div>
+
+        <div class="sessao">
+            <button class="btn-campo" onclick="relatorioGols()">Relatório de Desempenho</button>
+        </div>
+
+        <!-- Painel de Táticas (Desafio 9) -->
+        <div id="painelTatico" class="tatico-box">
+            <h3>ESTRATÉGIA DESBLOQUEADA</h3>
+            <p>Formação: 4-4-2 | Estilo: Ofensivo</p>
+        </div>
+    </div>
+
+    <!-- Botão Secreto -->
+    <button class="btn-secreto" onclick="areaSecreta()">PRANCHETA<br>TÁTICA</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
